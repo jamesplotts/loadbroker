@@ -11,6 +11,8 @@ On the **Locations** tab, an interchange's **Via Interchange** table lists what 
 
 Pending orders are saved with the game. In multiplayer only the host can order.
 
+If you also run [Anticipation](https://www.nexusmods.com/railroader/mods/2104) (0.1.2 or later), your orders show in its window under their interchange until the cars arrive. Neither mod needs the other.
+
 ## Install
 
 Copy this folder (`LoadBroker.dll`, `0Harmony.dll`, `Info.json`) to `Documents\Railroader\Mods\LoadBroker\`. It's a DLL mod, so turn on **Preferences > Features > Experimental > Allow Unsafe DLL Mods** and restart, then enable it under **Mods** on the main menu.

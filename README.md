@@ -1,7 +1,8 @@
 # Load Broker
 
 Source: https://github.com/jamesplotts/loadbroker
-Download: https://www.nexusmods.com/railroader/mods/2376 (or the GitHub releases)
+Download: https://github.com/jamesplotts/loadbroker/releases
+Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=loadbroker
 
 A Railroader 0.6 mod. Order a single carload straight from an interchange's price list.
 
@@ -14,7 +15,7 @@ On the **Locations** tab, an interchange's **Via Interchange** table lists what 
 
 Pending orders are saved with the game. In multiplayer only the host can order.
 
-If you also run [Anticipation](https://www.nexusmods.com/railroader/mods/2104) (0.1.2 or later), your orders show in its window under their interchange until the cars arrive. Neither mod needs the other.
+If you also run [Anticipation](https://github.com/jamesplotts/anticipation) (0.1.2 or later), your orders show in its window under their interchange until the cars arrive. Neither mod needs the other.
 
 ## Install
 

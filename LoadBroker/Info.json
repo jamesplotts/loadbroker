@@ -3,6 +3,7 @@
   "version": "__VERSION__",
   "name": "Load Broker",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/loadbroker",
   "description": "Order a single carload from an interchange's price list with a + button. A loaded car from a connecting railroad arrives within one to three days, leased to you until it's empty, then goes home through the interchange.",
   "assemblies": ["LoadBroker.dll"],
   "dependencies": {

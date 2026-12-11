@@ -1,5 +1,7 @@
 # Load Broker
 
+**Download:** [railroadermods.com/mod/loadbroker](https://railroadermods.com/mod/loadbroker) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/loadbroker
 Download: https://github.com/jamesplotts/loadbroker/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=loadbroker
